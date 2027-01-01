@@ -1,0 +1,17 @@
+{
+  "id": "KAGGLE_USERNAME/credit-default-risk-model",
+  "title": "Credit default risk: scorecard vs gradient boosting",
+  "code_file": "notebooks/analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "uciml/default-of-credit-card-clients-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
